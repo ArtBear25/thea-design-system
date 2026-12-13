@@ -1,0 +1,12 @@
+{
+  "name": "Schatten",
+  "position": 7,
+  "frage": "Welche Schatten heben Flächen voneinander ab?",
+  "spalten": [
+    "Versatz X",
+    "Versatz Y",
+    "Unschärfe",
+    "Farbe"
+  ],
+  "zeilen": []
+}

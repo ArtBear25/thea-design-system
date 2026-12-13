@@ -1,0 +1,9 @@
+{
+  "name": "Raster",
+  "position": 3,
+  "frage": "Welche Maße bestimmen das Raster?",
+  "spalten": [
+    "Wert"
+  ],
+  "zeilen": []
+}

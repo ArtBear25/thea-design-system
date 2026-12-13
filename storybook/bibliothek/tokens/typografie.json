@@ -1,0 +1,11 @@
+{
+  "name": "Typografie",
+  "position": 2,
+  "frage": "Welche Textstile sind als Einheit verwendbar?",
+  "spalten": [
+    "Größe",
+    "Gewicht",
+    "Zeilenhöhe"
+  ],
+  "zeilen": []
+}

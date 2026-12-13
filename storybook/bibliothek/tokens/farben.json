@@ -1,0 +1,9 @@
+{
+  "name": "Farben",
+  "position": 1,
+  "frage": "Welche Farben sind verfügbar und wofür wird jede eingesetzt?",
+  "spalten": [
+    "Wert"
+  ],
+  "zeilen": []
+}

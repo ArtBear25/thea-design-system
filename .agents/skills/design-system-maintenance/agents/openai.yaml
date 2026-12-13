@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design System Maintenance"
+  short_description: "Das Design System im Dialog aufbauen und pflegen"
+  default_prompt: "Nutze $design-system-maintenance für die nächste abgestimmte Ergänzung des Storybooks."

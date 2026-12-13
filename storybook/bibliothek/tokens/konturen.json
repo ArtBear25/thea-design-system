@@ -1,0 +1,11 @@
+{
+  "name": "Konturen",
+  "position": 6,
+  "frage": "Welche Eigenschaften definieren eine Kontur?",
+  "spalten": [
+    "Breite",
+    "Stil",
+    "Farbe"
+  ],
+  "zeilen": []
+}
